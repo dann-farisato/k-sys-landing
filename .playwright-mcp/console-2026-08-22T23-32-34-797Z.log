@@ -1,0 +1,294 @@
+[    1163ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[    1201ms] [LOG] [HMR] connected @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  593522ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  593558ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  615786ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  616377ms] [LOG] [Fast Refresh] done in 630ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  616434ms] ReferenceError: lexend is not defined
+    at RootLayout (about://React/Server/file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/.next/dev/server/chunks/ssr/%255Broot-of-the-server%255D__00d_gh6._.js?id=%255Bproject%255D/src/app/layout.tsx+%255Bapp-rsc%255D+(ecmascript)?171:61:23)
+    at resolveErrorDev (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:1937:105)
+    at processFullStringRow (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2456:29)
+    at processFullBinaryRow (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2415:9)
+    at processBinaryChunk (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2524:221)
+    at progress (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2711:13)
+[  616445ms] [LOG] [Fast Refresh] done in 630ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  616525ms] [LOG] [Fast Refresh] done in 630ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  620920ms] [LOG] [Fast Refresh] done in 630ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  620930ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/?:0
+[  620964ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  620979ms] [LOG] [HMR] connected @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  620997ms] ReferenceError: lexend is not defined
+    at RootLayout (about://React/Server/file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/.next/dev/server/chunks/ssr/%255Broot-of-the-server%255D__00d_gh6._.js?id=%255Bproject%255D/src/app/layout.tsx+%255Bapp-rsc%255D+(ecmascript)?0:61:23)
+    at resolveErrorDev (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:1937:105)
+    at processFullStringRow (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2456:29)
+    at processFullBinaryRow (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2415:9)
+    at processBinaryChunk (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2524:221)
+    at progress (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2711:13)
+[  626751ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/:0
+[  626767ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  626775ms] [LOG] [HMR] connected @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  626823ms] ReferenceError: lexend is not defined
+    at RootLayout (about://React/Server/file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/.next/dev/server/chunks/ssr/%255Broot-of-the-server%255D__00d_gh6._.js?id=%255Bproject%255D/src/app/layout.tsx+%255Bapp-rsc%255D+(ecmascript)?0:61:23)
+    at resolveErrorDev (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:1937:105)
+    at processFullStringRow (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2456:29)
+    at processFullBinaryRow (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2415:9)
+    at processBinaryChunk (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2524:221)
+    at progress (http://localhost:3010/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-6._.js:2711:13)
+[  636157ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  636165ms] [LOG] [HMR] connected @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  656383ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  656413ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  674807ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  674845ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  708564ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  708597ms] [LOG] [Fast Refresh] done in 1ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  754005ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  754035ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  766342ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  766381ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  783495ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  783530ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  793394ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  793430ms] [LOG] [Fast Refresh] done in 0ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  820129ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  820167ms] [LOG] [Fast Refresh] done in 4ms @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  838562ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1052
+[  838625ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1052
+[  853261ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1052
+[  853332ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  872820ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1052
+[  872890ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  927297ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1052
+[  927361ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  945065ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1052
+[  945266ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[  945304ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1052
+[  945409ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:1052
+[  945472ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/:0
+[  945532ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3010/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15093
+[  945558ms] Error: ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./src/app/page.tsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at Object.getCompilationErrors (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1417:59)
+    at DevBundlerService.getCompilationError (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/lib/dev-bundler-service.js:59:55)
+    at DevServer.getCompilationError (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/dev/next-dev-server.js:754:42)
+    at DevServer.findPageComponents (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/dev/next-dev-server.js:724:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/base-server.js:1828:26)
+[  945557ms] [LOG] [HMR] connected @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:756
+[  945559ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1817
+[  945619ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1817
+[  986716ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1817
+[  992882ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/:0
+[  992898ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3010/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15093
+[  992903ms] Error: ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./src/app/page.tsx:8:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at Object.getCompilationErrors (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1417:59)
+    at DevBundlerService.getCompilationError (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/lib/dev-bundler-service.js:59:55)
+    at DevServer.getCompilationError (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/dev/next-dev-server.js:754:42)
+    at DevServer.findPageComponents (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/dev/next-dev-server.js:724:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/danfarisato/Desktop/DEV2026/k-sys-landing-page/node_modules/next/dist/server/base-server.js:1828:26)
+[  992904ms] [LOG] [HMR] connected @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:756
+[  992904ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1817
+[  992938ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1817
+[  997251ms] [ERROR] ./src/app/page.tsx:8:1
+Error: Module not found: Can't resolve '@/components/founders'
+   6 | import { Manifesto } from "@/components/manifesto";
+   7 | import { ServiceLog } from "@/components/service-log";
+>  8 | import { Founders } from "@/components/founders";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import { Pricing } from "@/components/pricing";
+  10 | import { DemoForm } from "@/components/demo-form";
+  11 | import { SiteFooter } from "@/components/site-footer";
+
+Import map: aliased to relative './src/components/founders' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1817
+[ 1012416ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776
+[ 1012449ms] [LOG] [HMR] connected @ http://localhost:3010/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:776

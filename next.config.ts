@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Pin the workspace root — otherwise Turbopack walks up and picks up
+  // an unrelated package-lock.json in the home directory.
+  turbopack: { root: __dirname },
 };
 
 export default nextConfig;

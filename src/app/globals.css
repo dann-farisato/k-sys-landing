@@ -1,26 +1,252 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* ── Palette ─────────────────────────────────────────────
+     Warm near-black ground, bone type, citrus as the only
+     chroma. Each colour keeps one job:
+       orange — action (CTAs, live state)
+       lemon  — emphasis (the accented display word)
+       lime   — gain (metrics that moved the right way)      */
+  --color-night: #131210;
+  --color-night-2: #1b1917;
+  --color-night-3: #232019;
+  --color-bone: #ece5d5;
+  --color-bone-soft: #918a7c;
+  --color-orange: #ff6a13;
+  --color-lemon: #f2e33c;
+  --color-lime: #b8e829;
+
+  /* Display is the luxury half of the fusion; body and mono stay
+     the app's own faces so the brand still resolves. */
+  --font-display: var(--font-bodoni), "Didot", "Times New Roman", serif;
+  --font-body: var(--font-jakarta), -apple-system, system-ui, sans-serif;
+  --font-mono: var(--font-jbmono), ui-monospace, monospace;
+
+  /* Hairline is the default rule now. Heavy is reserved for the
+     few structural edges that carry the brutalist DNA. */
+  --hair: color-mix(in srgb, var(--color-bone) 18%, transparent);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    background: var(--color-night);
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    background: var(--color-night);
+    color: var(--color-bone);
+    font-family: var(--font-body);
+  }
+
+  /* Grain plate — screen-blended so it lifts the black rather
+     than muddying it, the way film grain sits on a dark frame. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    pointer-events: none;
+    opacity: 0.05;
+    mix-blend-mode: screen;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  ::selection {
+    background: var(--color-lemon);
+    color: var(--color-night);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-orange);
+    outline-offset: 3px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  /* ── Type ───────────────────────────────────────────────── */
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 0.94;
+    letter-spacing: -0.01em;
+  }
+
+  /* Spaced caps — the reference's section-title treatment. */
+  .display-caps {
+    font-family: var(--font-display);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    line-height: 1.02;
+  }
+
+  /* Centred editorial paragraph: serif, airy, max ~46 characters. */
+  .editorial {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.42;
+    letter-spacing: 0.005em;
+  }
+
+  .label {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    line-height: 1;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+
+  /* ── Ornament ───────────────────────────────────────────── */
+  /* Hairline · circle · hairline — the divider that sets the
+     luxury cadence between blocks. */
+  .ornament {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .ornament::before,
+  .ornament::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: var(--hair);
+  }
+
+  .ornament > span {
+    width: 5px;
+    height: 5px;
+    border: 1px solid var(--color-bone-soft);
+    border-radius: 9999px;
+    flex: none;
+  }
+
+  /* ── Motion ─────────────────────────────────────────────── */
+  .rise {
+    animation: rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.75rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .fade {
+    animation: fade 1.4s ease backwards;
+  }
+
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .marquee-track {
+    animation: marquee 44s linear infinite;
+  }
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  .spin-slow {
+    animation: spin 22s linear infinite;
+  }
+
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .blink {
+    animation: blink 2s steps(1) infinite;
+  }
+
+  @keyframes blink {
+    50% {
+      opacity: 0.2;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rise,
+    .fade,
+    .marquee-track,
+    .spin-slow,
+    .blink {
+      animation: none !important;
+    }
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  /* ── Interaction ────────────────────────────────────────── */
+  /* Citrus wipes up from below — the one signature move, kept
+     from the brutalist pass because it still reads on dark. */
+  .fill {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    transition: color 0.35s ease;
+  }
+
+  .fill::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-orange);
+    transform: translateY(101%);
+    transition: transform 0.45s cubic-bezier(0.76, 0, 0.24, 1);
+  }
+
+  .fill:hover::after,
+  .fill:focus-visible::after {
+    transform: translateY(0);
+  }
+
+  .fill:hover,
+  .fill:focus-visible {
+    color: var(--color-night);
+  }
+
+  /* Underline that draws in from the left. */
+  .draw {
+    background-image: linear-gradient(var(--color-orange), var(--color-orange));
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.4s cubic-bezier(0.76, 0, 0.24, 1);
+  }
+
+  .draw:hover,
+  .draw:focus-visible {
+    background-size: 100% 1px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fill::after,
+    .draw {
+      transition: none;
+    }
+  }
+
+  .hair {
+    border-color: var(--hair);
+  }
 }

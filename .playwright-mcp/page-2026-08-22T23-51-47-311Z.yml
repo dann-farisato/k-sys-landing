@@ -1,0 +1,414 @@
+- generic [active] [ref=f7e1]:
+  - link "Skip to content" [ref=f7e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f7e3]:
+    - generic [ref=f7e4]:
+      - link "K—System" [ref=f7e5] [cursor=pointer]:
+        - /url: "#top"
+      - navigation [ref=f7e6]:
+        - link "Modules" [ref=f7e7] [cursor=pointer]:
+          - /url: "#modules"
+        - link "Proof" [ref=f7e8] [cursor=pointer]:
+          - /url: "#proof"
+        - link "Pricing" [ref=f7e9] [cursor=pointer]:
+          - /url: "#pricing"
+        - link "[ Book a demo ]" [ref=f7e10] [cursor=pointer]:
+          - /url: "#demo"
+  - main [ref=f7e11]:
+    - generic [ref=f7e12]:
+      - generic [ref=f7e13]:
+        - generic [ref=f7e14]: Restaurant Intelligence
+        - heading "Run the pass. Not the guesswork." [level=1] [ref=f7e15]:
+          - generic [ref=f7e16]: Run the pass.
+          - generic [ref=f7e17]: Not the guesswork.
+        - paragraph [ref=f7e20]: One system for the recipe bible, live inventory, and the forecast that tells you what to order — built inside a working kitchen, where every gram is costed.
+        - generic [ref=f7e21]:
+          - link "[ Book a demo ]" [ref=f7e22] [cursor=pointer]:
+            - /url: "#demo"
+          - link "[ See the modules ]" [ref=f7e23] [cursor=pointer]:
+            - /url: "#modules"
+      - generic [ref=f7e24]:
+        - generic [ref=f7e25]:
+          - generic [ref=f7e26]:
+            - term [ref=f7e27]: Deployment
+            - definition [ref=f7e28]: Multi-tenant
+          - generic [ref=f7e29]:
+            - term [ref=f7e30]: Kitchen
+            - definition [ref=f7e31]: Fine dining
+          - generic [ref=f7e32]:
+            - term [ref=f7e33]: Pilot
+            - definition [ref=f7e34]: Lisbon
+          - generic [ref=f7e35]:
+            - term [ref=f7e36]: From
+            - definition [ref=f7e37]: €299 / mo
+        - generic [ref=f7e38]:
+          - generic [ref=f7e39]: Live in Lisbon
+          - link "Scroll to the modules" [ref=f7e41] [cursor=pointer]:
+            - /url: "#modules"
+            - img [ref=f7e42]:
+              - generic [ref=f7e43]: Scroll · The system · Scroll · The system ·
+    - generic [ref=f7e46]:
+      - list [ref=f7e47]:
+        - listitem [ref=f7e48]:
+          - generic [ref=f7e49]: Stock-outs ↓40%
+          - generic [ref=f7e50]: ✳
+        - listitem [ref=f7e51]:
+          - generic [ref=f7e52]: Food waste ↓15%
+          - generic [ref=f7e53]: ✳
+        - listitem [ref=f7e54]:
+          - generic [ref=f7e55]: Recipe costing to the gram
+          - generic [ref=f7e56]: ✳
+        - listitem [ref=f7e57]:
+          - generic [ref=f7e58]: Par levels that learn
+          - generic [ref=f7e59]: ✳
+        - listitem [ref=f7e60]:
+          - generic [ref=f7e61]: Supplier prices tracked daily
+          - generic [ref=f7e62]: ✳
+        - listitem [ref=f7e63]:
+          - generic [ref=f7e64]: Built on a working pass
+          - generic [ref=f7e65]: ✳
+      - list [ref=f7e66]:
+        - listitem [ref=f7e67]:
+          - generic [ref=f7e68]: Stock-outs ↓40%
+          - generic [ref=f7e69]: ✳
+        - listitem [ref=f7e70]:
+          - generic [ref=f7e71]: Food waste ↓15%
+          - generic [ref=f7e72]: ✳
+        - listitem [ref=f7e73]:
+          - generic [ref=f7e74]: Recipe costing to the gram
+          - generic [ref=f7e75]: ✳
+        - listitem [ref=f7e76]:
+          - generic [ref=f7e77]: Par levels that learn
+          - generic [ref=f7e78]: ✳
+        - listitem [ref=f7e79]:
+          - generic [ref=f7e80]: Supplier prices tracked daily
+          - generic [ref=f7e81]: ✳
+        - listitem [ref=f7e82]:
+          - generic [ref=f7e83]: Built on a working pass
+          - generic [ref=f7e84]: ✳
+    - region [ref=f7e85]:
+      - generic [ref=f7e86]:
+        - text: 002 — Evidence
+        - heading "What the pilot moved" [level=2] [ref=f7e87]
+        - paragraph [ref=f7e88]: Lisbon · three months of service
+      - generic [ref=f7e91]:
+        - article [ref=f7e92]:
+          - paragraph [ref=f7e93]: ↓40%
+          - heading "Stock-outs" [level=3] [ref=f7e94]
+          - paragraph [ref=f7e95]: Fewer dishes 86'd mid-service
+        - article [ref=f7e96]:
+          - paragraph [ref=f7e97]: ↓15%
+          - heading "Food waste" [level=3] [ref=f7e98]
+          - paragraph [ref=f7e99]: Less product into the bin
+        - article [ref=f7e100]:
+          - paragraph [ref=f7e101]: "11"
+          - heading "In pipeline" [level=3] [ref=f7e102]
+          - paragraph [ref=f7e103]: Restaurants queued to onboard
+        - article [ref=f7e104]:
+          - paragraph [ref=f7e105]: "3"
+          - heading "Months live" [level=3] [ref=f7e106]
+          - paragraph [ref=f7e107]: Continuous service data
+      - paragraph [ref=f7e108]: "Source: K—System Lisbon pilot · Independent validation in progress"
+    - region [ref=f7e109]:
+      - generic [ref=f7e110]:
+        - text: 003 — The system
+        - heading "Six modules, one login" [level=2] [ref=f7e111]
+        - paragraph [ref=f7e112]: Built for kitchens that change the menu
+      - generic [ref=f7e115]:
+        - article [ref=f7e116]:
+          - generic [ref=f7e117]: "01"
+          - heading "Recipe Bible" [level=3] [ref=f7e118]
+          - paragraph [ref=f7e119]: Every dish costed to the gram. Change a supplier price and each plate that uses it re-costs itself.
+          - generic [ref=f7e120]:
+            - generic [ref=f7e121]:
+              - term [ref=f7e122]: Costing
+              - definition [ref=f7e123]: Per gram
+            - generic [ref=f7e124]:
+              - term [ref=f7e125]: Yields
+              - definition [ref=f7e126]: Tracked
+            - generic [ref=f7e127]:
+              - term [ref=f7e128]: Allergens
+              - definition [ref=f7e129]: Flagged
+        - article [ref=f7e130]:
+          - generic [ref=f7e131]: "02"
+          - heading "Inventory" [level=3] [ref=f7e132]
+          - paragraph [ref=f7e133]: Live levels across walk-in, dry store and freezer. Counts take minutes, not a closed Monday.
+          - generic [ref=f7e134]:
+            - generic [ref=f7e135]:
+              - term [ref=f7e136]: Counts
+              - definition [ref=f7e137]: Mobile
+            - generic [ref=f7e138]:
+              - term [ref=f7e139]: Par levels
+              - definition [ref=f7e140]: Adaptive
+            - generic [ref=f7e141]:
+              - term [ref=f7e142]: Suppliers
+              - definition [ref=f7e143]: Multi
+        - article [ref=f7e144]:
+          - generic [ref=f7e145]: "03"
+          - heading "Forecasting" [level=3] [ref=f7e146]
+          - paragraph [ref=f7e147]: Covers, season and your own service history become tomorrow's order sheet — before the rep calls.
+          - generic [ref=f7e148]:
+            - generic [ref=f7e149]:
+              - term [ref=f7e150]: Engine
+              - definition [ref=f7e151]: Claude
+            - generic [ref=f7e152]:
+              - term [ref=f7e153]: Horizon
+              - definition [ref=f7e154]: 14 days
+            - generic [ref=f7e155]:
+              - term [ref=f7e156]: Signal
+              - definition [ref=f7e157]: Covers + history
+        - article [ref=f7e158]:
+          - generic [ref=f7e159]: "04"
+          - heading "Waste Log" [level=3] [ref=f7e160]
+          - paragraph [ref=f7e161]: Trim, spoilage and comps captured at the bin. The number that never reached a P&L, finally visible.
+          - generic [ref=f7e162]:
+            - generic [ref=f7e163]:
+              - term [ref=f7e164]: Capture
+              - definition [ref=f7e165]: At source
+            - generic [ref=f7e166]:
+              - term [ref=f7e167]: Reporting
+              - definition [ref=f7e168]: Per station
+            - generic [ref=f7e169]:
+              - term [ref=f7e170]: Trend
+              - definition [ref=f7e171]: Weekly
+        - article [ref=f7e172]:
+          - generic [ref=f7e173]: "05"
+          - heading "Suppliers" [level=3] [ref=f7e174]
+          - paragraph [ref=f7e175]: Price lists tracked daily. When cod moves €2/kg you hear it from the system, not from the invoice.
+          - generic [ref=f7e176]:
+            - generic [ref=f7e177]:
+              - term [ref=f7e178]: Price watch
+              - definition [ref=f7e179]: Daily
+            - generic [ref=f7e180]:
+              - term [ref=f7e181]: Orders
+              - definition [ref=f7e182]: One tap
+            - generic [ref=f7e183]:
+              - term [ref=f7e184]: History
+              - definition [ref=f7e185]: Full
+        - article [ref=f7e186]:
+          - generic [ref=f7e187]: "06"
+          - heading "Margins" [level=3] [ref=f7e188]
+          - paragraph [ref=f7e189]: Plate-level profitability across the menu. Know which dish is quietly funding the others.
+          - generic [ref=f7e190]:
+            - generic [ref=f7e191]:
+              - term [ref=f7e192]: View
+              - definition [ref=f7e193]: Per plate
+            - generic [ref=f7e194]:
+              - term [ref=f7e195]: GP target
+              - definition [ref=f7e196]: Per section
+            - generic [ref=f7e197]:
+              - term [ref=f7e198]: Alerts
+              - definition [ref=f7e199]: On drift
+    - generic [ref=f7e200]:
+      - paragraph [ref=f7e201]: Built for service.Not for spreadsheets.
+      - paragraph [ref=f7e204]: Most kitchen software was drawn for a chain — four hundred covers a night and a central buyer. Fine dining does not work that way. The menu changes, the supplier is a boat, and the head chef is the buyer. K—System was built inside that reality, on a working pass.
+    - region [ref=f7e205]:
+      - generic [ref=f7e206]:
+        - text: 004 — Record
+        - heading "Service log" [level=2] [ref=f7e207]
+        - paragraph [ref=f7e208]: Updated weekly
+      - list [ref=f7e211]:
+        - listitem [ref=f7e212]:
+          - generic [ref=f7e213]: "05"
+          - generic [ref=f7e214]: Margins — plate-level gross profit
+          - generic [ref=f7e215]: Building
+        - listitem [ref=f7e216]:
+          - generic [ref=f7e217]: "04"
+          - generic [ref=f7e218]: Dublin onboarding — first Irish kitchen
+          - generic [ref=f7e219]: Next
+        - listitem [ref=f7e220]:
+          - generic [ref=f7e221]: "03"
+          - generic [ref=f7e222]: Forecasting engine — 14-day horizon
+          - generic [ref=f7e223]: Live
+        - listitem [ref=f7e224]:
+          - generic [ref=f7e225]: "02"
+          - generic [ref=f7e226]: Closed beta — 11 restaurants queued
+          - generic [ref=f7e227]: Full
+        - listitem [ref=f7e228]:
+          - generic [ref=f7e229]: "01"
+          - generic [ref=f7e230]: Lisbon pilot — first service on K—System
+          - generic [ref=f7e231]: Live
+    - region [ref=f7e232]:
+      - figure "Head chef · Lisbon pilot" [ref=f7e233]:
+        - blockquote [ref=f7e234]: “Every kitchen I've run kept its real numbers on a clipboard by the walk-in. K—System is that clipboard — except it counts.”
+      - heading "Who built K—System" [level=2] [ref=f7e236]
+      - generic [ref=f7e237]:
+        - article [ref=f7e238]:
+          - heading "The kitchen side" [level=3] [ref=f7e239]
+          - paragraph [ref=f7e240]: Fifteen years on Dublin passes. The workflow K—System runs on was drawn from real service, and is still cooked nightly.
+        - article [ref=f7e241]:
+          - heading "The engineering side" [level=3] [ref=f7e242]
+          - paragraph [ref=f7e243]: The platform — FastAPI, Next.js, Supabase, and Claude doing the forecasting. Shipped continuously against the live pilot.
+    - region [ref=f7e244]:
+      - generic [ref=f7e245]:
+        - text: 006 — Terms
+        - heading "Pricing" [level=2] [ref=f7e246]
+        - paragraph [ref=f7e247]: Per site · billed monthly
+      - generic [ref=f7e250]:
+        - article [ref=f7e251]:
+          - generic [ref=f7e252]: "01"
+          - heading "Starter" [level=3] [ref=f7e253]
+          - paragraph [ref=f7e254]: One kitchen finding its feet
+          - paragraph [ref=f7e255]: €299
+          - paragraph [ref=f7e256]: per month
+          - generic [ref=f7e257]:
+            - generic [ref=f7e258]:
+              - term [ref=f7e259]: Sites
+              - definition [ref=f7e260]: "1"
+            - generic [ref=f7e261]:
+              - term [ref=f7e262]: Modules
+              - definition [ref=f7e263]: Recipes + Inventory
+            - generic [ref=f7e264]:
+              - term [ref=f7e265]: Users
+              - definition [ref=f7e266]: Up to 5
+            - generic [ref=f7e267]:
+              - term [ref=f7e268]: Forecasting
+              - definition [ref=f7e269]: —
+            - generic [ref=f7e270]:
+              - term [ref=f7e271]: Support
+              - definition [ref=f7e272]: Email
+          - link "[ Book a demo ]" [ref=f7e273] [cursor=pointer]:
+            - /url: "#demo"
+        - article [ref=f7e274]:
+          - generic [ref=f7e275]: Most kitchens
+          - generic [ref=f7e276]: "02"
+          - heading "Professional" [level=3] [ref=f7e277]
+          - paragraph [ref=f7e278]: Full service, full stack
+          - paragraph [ref=f7e279]: €599
+          - paragraph [ref=f7e280]: per month
+          - generic [ref=f7e281]:
+            - generic [ref=f7e282]:
+              - term [ref=f7e283]: Sites
+              - definition [ref=f7e284]: Up to 3
+            - generic [ref=f7e285]:
+              - term [ref=f7e286]: Modules
+              - definition [ref=f7e287]: All six
+            - generic [ref=f7e288]:
+              - term [ref=f7e289]: Users
+              - definition [ref=f7e290]: Unlimited
+            - generic [ref=f7e291]:
+              - term [ref=f7e292]: Forecasting
+              - definition [ref=f7e293]: Included
+            - generic [ref=f7e294]:
+              - term [ref=f7e295]: Support
+              - definition [ref=f7e296]: Priority + onboarding
+          - link "[ Book a demo ]" [ref=f7e297] [cursor=pointer]:
+            - /url: "#demo"
+        - article [ref=f7e298]:
+          - generic [ref=f7e299]: "03"
+          - heading "Enterprise" [level=3] [ref=f7e300]
+          - paragraph [ref=f7e301]: Groups and multi-site operators
+          - paragraph [ref=f7e302]: Custom
+          - paragraph
+          - generic [ref=f7e303]:
+            - generic [ref=f7e304]:
+              - term [ref=f7e305]: Sites
+              - definition [ref=f7e306]: Unlimited
+            - generic [ref=f7e307]:
+              - term [ref=f7e308]: Modules
+              - definition [ref=f7e309]: All six + custom
+            - generic [ref=f7e310]:
+              - term [ref=f7e311]: Users
+              - definition [ref=f7e312]: Unlimited
+            - generic [ref=f7e313]:
+              - term [ref=f7e314]: Forecasting
+              - definition [ref=f7e315]: Tuned per site
+            - generic [ref=f7e316]:
+              - term [ref=f7e317]: Support
+              - definition [ref=f7e318]: Dedicated
+          - link "[ Book a demo ]" [ref=f7e319] [cursor=pointer]:
+            - /url: "#demo"
+      - paragraph [ref=f7e320]: Gain-share available in place of a flat fee — a cut of verified savings instead
+    - region [ref=f7e321]:
+      - generic [ref=f7e322]:
+        - text: 007 — Next
+        - heading "Book a demo" [level=2] [ref=f7e323]
+        - paragraph [ref=f7e324]: Thirty minutes · your menu on screen
+      - generic [ref=f7e327]:
+        - generic [ref=f7e328]:
+          - paragraph [ref=f7e329]: This is not another dashboard.
+          - paragraph [ref=f7e330]: Screen shared, your menu on it. We cost three of your dishes live and show you the order sheet the system would have sent last Tuesday.
+          - list [ref=f7e331]:
+            - listitem [ref=f7e332]:
+              - generic [ref=f7e333]: ✳
+              - generic [ref=f7e334]: No slide deck
+            - listitem [ref=f7e335]:
+              - generic [ref=f7e336]: ✳
+              - generic [ref=f7e337]: Your recipes, not a sample kitchen
+            - listitem [ref=f7e338]:
+              - generic [ref=f7e339]: ✳
+              - generic [ref=f7e340]: A straight answer on whether it fits
+        - generic [ref=f7e341]:
+          - generic [ref=f7e342]:
+            - generic [ref=f7e343]:
+              - generic [ref=f7e344]: Your name *
+              - textbox "Your name *" [ref=f7e345]
+            - generic [ref=f7e346]:
+              - generic [ref=f7e347]: Restaurant *
+              - textbox "Restaurant *" [ref=f7e348]
+            - generic [ref=f7e349]:
+              - generic [ref=f7e350]: Email *
+              - textbox "Email *" [ref=f7e351]
+            - generic [ref=f7e352]:
+              - generic [ref=f7e353]: City *
+              - textbox "City *" [ref=f7e354]
+          - group "Covers per night" [ref=f7e355]:
+            - generic [ref=f7e357]:
+              - generic [ref=f7e358] [cursor=pointer]:
+                - radio "Under 40" [ref=f7e359]
+                - text: Under 40
+              - generic [ref=f7e360] [cursor=pointer]:
+                - radio "40–80" [checked] [ref=f7e361]
+                - text: 40–80
+              - generic [ref=f7e362] [cursor=pointer]:
+                - radio "80–150" [ref=f7e363]
+                - text: 80–150
+              - generic [ref=f7e364] [cursor=pointer]:
+                - radio "150+" [ref=f7e365]
+                - text: 150+
+          - generic [ref=f7e366]:
+            - text: What's hurting right now?
+            - textbox "What's hurting right now?" [ref=f7e367]:
+              - /placeholder: Ordering, waste, costing, all of it…
+          - button "[ Request a demo ]" [ref=f7e368]
+          - paragraph [ref=f7e369]: No sales sequence. One reply.
+  - contentinfo [ref=f7e370]:
+    - generic [ref=f7e372]:
+      - generic [ref=f7e373]:
+        - generic [ref=f7e374]: K—System · Restaurant Intelligence ·
+        - generic [ref=f7e375]: K—System · Restaurant Intelligence ·
+        - generic [ref=f7e376]: K—System · Restaurant Intelligence ·
+      - generic [ref=f7e377]:
+        - generic [ref=f7e378]: K—System · Restaurant Intelligence ·
+        - generic [ref=f7e379]: K—System · Restaurant Intelligence ·
+        - generic [ref=f7e380]: K—System · Restaurant Intelligence ·
+    - generic [ref=f7e381]:
+      - generic [ref=f7e382]:
+        - paragraph [ref=f7e383]: K—System
+        - paragraph [ref=f7e384]: Restaurant intelligence for fine dining.
+        - paragraph [ref=f7e385]: Lisbon → Dublin → London → EU
+      - navigation "System" [ref=f7e386]:
+        - heading "System" [level=2] [ref=f7e387]
+        - list [ref=f7e388]:
+          - listitem [ref=f7e389]:
+            - link "Modules" [ref=f7e390] [cursor=pointer]:
+              - /url: "#modules"
+          - listitem [ref=f7e391]:
+            - link "Pricing" [ref=f7e392] [cursor=pointer]:
+              - /url: "#pricing"
+          - listitem [ref=f7e393]:
+            - link "Book a demo" [ref=f7e394] [cursor=pointer]:
+              - /url: "#demo"
+      - navigation "Contact" [ref=f7e395]:
+        - heading "Contact" [level=2] [ref=f7e396]
+        - list [ref=f7e397]:
+          - listitem [ref=f7e398]:
+            - link "hello@k-system.io" [ref=f7e399] [cursor=pointer]:
+              - /url: mailto:hello@k-system.io
+          - listitem [ref=f7e400]:
+            - link "Pitch deck" [ref=f7e401] [cursor=pointer]:
+              - /url: https://ksys-pitch-deck.web.app
+    - generic [ref=f7e402]:
+      - generic [ref=f7e403]: © 2026 K—System
+      - generic [ref=f7e404]: Multi-tenant restaurant management system
+  - button "Open Next.js Dev Tools" [ref=f7e410] [cursor=pointer]
