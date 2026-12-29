@@ -7,7 +7,6 @@ import {
 } from "next/font/google";
 import "./globals.css";
 
-/* Loaded for one job only: the wordmark, which must match the app. */
 const lexend = Lexend({
   subsets: ["latin"],
   weight: ["800"],
@@ -15,9 +14,6 @@ const lexend = Lexend({
   display: "swap",
 });
 
-/* Body and mono are the app's own faces, so the landing page and the
-   product still read as one brand. Display is the exception: a
-   high-contrast Didone carries the editorial half of the design. */
 const bodoni = Bodoni_Moda({
   subsets: ["latin"],
   weight: ["400", "500"],
@@ -41,36 +37,41 @@ const jbMono = JetBrains_Mono({
 });
 
 const DESCRIPTION =
-  "K—System is the multi-tenant restaurant management system for fine dining. " +
-  "Recipe bible, live inventory, and AI forecasting on one pass. " +
-  "Pilot kitchens cut stock-outs 40% and food waste 15%.";
+  "K—System connects restaurant recipes, inventory, purchasing and sales intelligence. " +
+  "A clearer operating picture for chefs, owners and hospitality teams.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://k-system.io"),
+  metadataBase: new URL("https://ksystem.ai"),
   title: {
-    default: "K—System · Restaurant Intelligence",
+    default: "K—System · Restaurant Intelligence Operating System",
     template: "%s · K—System",
   },
   description: DESCRIPTION,
   keywords: [
-    "restaurant management system",
-    "kitchen inventory software",
-    "fine dining",
+    "restaurant intelligence",
+    "restaurant operations software",
+    "recipe costing",
+    "restaurant inventory management",
     "food cost control",
-    "recipe management",
-    "food waste reduction",
+    "menu planning",
+    "restaurant purchasing",
+    "hospitality analytics",
   ],
   openGraph: {
     type: "website",
     siteName: "K—System",
-    title: "K—System · Restaurant Intelligence",
+    title: "K—System · Restaurant Intelligence Operating System",
     description: DESCRIPTION,
     locale: "en_IE",
+    url: "https://ksystem.ai",
   },
   twitter: {
     card: "summary_large_image",
-    title: "K—System · Restaurant Intelligence",
+    title: "K—System · Restaurant Intelligence Operating System",
     description: DESCRIPTION,
+  },
+  alternates: {
+    canonical: "https://ksystem.ai",
   },
   robots: { index: true, follow: true },
 };
